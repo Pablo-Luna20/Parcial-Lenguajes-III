@@ -1,0 +1,67 @@
+body {
+    font-family: sans-serif;
+    background-color: rgb(190, 167, 167);
+    margin: 0;
+    padding: 40px;
+}
+
+.form-container {
+    background-color: white;
+    width: 400px;
+    margin: 0 auto;
+    padding: 20px;
+    border: 1px solid white;
+}
+
+h2 {
+    text-align: center;
+}
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+input {
+    width: 95%;
+    padding: 8px;
+    border: 1px solid gray;
+}
+
+.error-msg {
+    color: red;
+    font-size: 13px;
+    display: block;
+    margin-top: 5px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background-color: gray;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+.btn-secondary {
+    background-color: orange;
+}
+
+.exito-msg {
+    color: green;
+    text-align: center;
+    margin-top: 15px;
+    padding: 10px;
+    border: 1px solid green;
+}
+
+#resultadoPreguntas {
+    margin-top: 20px;
+    border-top: 1px solid black;
+    padding-top: 10px;
+}
